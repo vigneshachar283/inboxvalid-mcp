@@ -3,6 +3,7 @@
 An MCP server exposing a `verify_email` tool, built for the InboxValid.ai
 internship assignment (Task 2, Option A).
 
+
 ## What it does
 
 Exposes one MCP tool, `verify_email(address)`, that runs three checks in
